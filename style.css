@@ -1,0 +1,44 @@
+@font-face {
+  font-family: "Norse";
+  src:
+    url("assets/fonts/Norse-Bold.woff2") format("woff2"),
+    url("assets/fonts/Norse-Bold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+.container {
+  display: flex;
+  min-width: 100vw;
+}
+
+.left-sidebar {
+  background-image: url(assets/img/left-sidebar-background.jpg);
+  min-width: 350px;
+  min-height: 100vh;
+  background-color: limegreen;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-top: 20%;
+}
+
+h1 {
+  font-family: Norse;
+  color: white;
+}
+
+.header {
+  display: flex;
+  max-height: 200px;
+  justify-content: center;
+  min-width: 100%;
+  font-size: 40px;
+  background-color: rgba(0, 0, 0, 0.5);
+  align-items: center;
+}
+
+img {
+  max-width: 80px;
+  height: 97px;
+}
