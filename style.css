@@ -67,11 +67,12 @@ img {
   height: 97px;
 }
 .caption {
-  bottom: 20px;
-  background-color: var(--header-background);
+  /* background-color: var(--header-background); */
   margin-top: auto;
+  margin-bottom: 20px;
   display: block;
   width: 100%;
+  font-size: 14px;
   text-align: center;
   color: #ffffff;
   font-family: var(--primary-font-family);
