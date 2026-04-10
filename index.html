@@ -15,39 +15,65 @@
             <div class="header"><img src="assets/img/odin-lined.png" alt="">
                 <h1>ODIN</h1>
             </div>
+            <span class="caption">Source: <a
+                    href="https://unsplash.com/photos/green-leaf-plant-in-close-up-photography-25xggax4bSA">Green
+                    leaf</a></span>
         </div>
         <div class="form-sidebar">
             <div class="quote-space">
-                <p>This is not a reall online service! You know you need something like this in your life to help you
-                    realize your deepest dreams.
+                <p>This is not a real online service! You know you need something like this in your life to help you
+                    realize your deepest dreams.<br>
                     Sign up now to get started
                 </p>
-                <p> <i>You know you want to</i></p>
+                <p> You<i> know you want to</i></p>
             </div>
             <div class="form-space">
                 <form action="">
                     <fieldset>
                         <legend>Let's Do this!</legend>
-                        <label for="">FIRST NAME</label>
-                        <input type="text">
-                        <label for="">LAST NAME</label>
-                        <input type="text">
-                        <label for="">EMAIL</label>
-                        <input type="text">
-                        <label for="">PHONE NUMBER</label>
-                        <input type="text">
-                        <label for="">PASSWORD</label>
-                        <input type="text">
-                        <label for="">CONFIRM PASSWORD</label>
-                        <input type="text">
+                        <div class="field-row">
+                            <div class="field">
+                                <label for="">FIRST NAME</label>
+                                <input type="text" required>
+                            </div>
+
+                            <div class="field">
+                                <label for="">LAST NAME</label>
+                                <input type="text" required>
+                            </div>
+                        </div>
+                        <div class="field-row">
+                            <div class="field">
+
+                                <label for="">EMAIL</label>
+                                <input type="email" required>
+                            </div>
+                            <div class="field">
+                                <label for="">PHONE NUMBER</label>
+                                <input type="number" required>
+                            </div>
+                        </div>
+                        <div class="field-row">
+                            <div class="field">
+                                <label for="">PASSWORD</label>
+                                <input type="password" required>
+                            </div>
+                            <div class="field">
+                                <label for="">CONFIRM PASSWORD</label>
+                                <input type="password" required>
+                            </div>
+                        </div>
                     </fieldset>
-
-                    <button type="submit">Create Account</button>
-                    <p>Already have an account? <a href="#">Log in</a></p>
-                </form>
             </div>
-
+            </fieldset>
+            <div class="action">
+                <button type="submit">Create Account</button>
+                <p class="question">Already have an account? <a href="#" class="login">Log in</a></p>
+            </div>
+            </form>
         </div>
+
+    </div>
     </div>
 
     <script src="form.js"></script>
