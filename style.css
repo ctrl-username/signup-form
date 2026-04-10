@@ -109,14 +109,16 @@ img {
 fieldset {
   padding: 0;
 }
-
+legend {
+  margin-bottom: 20px;
+}
 .form-space {
   display: flex;
   background-color: var(--form-field-background);
   gap: 1.5rem;
   flex-direction: column;
   padding-top: 10px;
-  padding-bottom: 10px;
+  padding-bottom: 30px;
   box-shadow: 5px 5px 15px rgba(177, 176, 176, 0.3);
 }
 form {
